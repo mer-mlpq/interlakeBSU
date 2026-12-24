@@ -16,7 +16,7 @@ section {
 .hero .container{
   border-radius: var(--space-1);
   background-color: var(--clr-primary);
-  color: var(--clr-white);
+  color: var(--clr-dark);
   padding: var(--space-7) var(--space-3) var(--space-8) var(--space-3);
 }
 .primary-header {
@@ -32,7 +32,7 @@ section {
   padding: 0.75rem 1.5rem;
   border-radius: 9999px;
   background-color: var(--clr-light);
-  color: var(--clr-primary);
+  color: var(--clr-dark);
   width: 50%;
   text-align: center;
   text-decoration: none;
@@ -89,13 +89,13 @@ section {
   cursor: pointer;
   width: 1.75rem;
   aspect-ratio: 1;
-  background-image: url(/images/icon-hamburger.svg);
+  background-image: url(../images/icon-hamburger.svg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
 }
 .mobile-nav-toggle[aria-expanded="true"] {
-  background-image: url(/images/icon-close.svg);
+  background-image: url(../images/icon-close.svg);
   width: 1.75rem;
 }
 
@@ -148,7 +148,7 @@ section {
 .join-section .container{
   border-radius: var(--space-1);
   background-color: var(--clr-primary);
-  color: var(--clr-white);
+  color: var(--clr-dark);
   padding: var(--space-7) var(--space-3) var(--space-8) var(--space-3);
 }
 .newsletter-section{

@@ -9,10 +9,12 @@ function toggleMenu() {
 
   if (isOpen) {
     primaryNav.removeAttribute("data-visible");
+    navToggle.setAttribute("aria-expanded", "false");
     primaryHeader.removeAttribute("data-overlay");
     document.body.classList.remove("no-scroll");
   } else {
     primaryNav.setAttribute("data-visible", "");
+    navToggle.setAttribute("aria-expanded", "true");
     primaryHeader.setAttribute("data-overlay", "");
     if (isSmallScreen) document.body.classList.add("no-scroll");
   }
